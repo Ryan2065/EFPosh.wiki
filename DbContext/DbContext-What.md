@@ -8,4 +8,3 @@ You always have to start with a DbContext, and EFPosh gives you three ways to cr
 2. [Manually build a DbContext](DbContext-Build)
 3. [Bring a compiled C# DbContext](DbContext-BringYourOwn)
 
-Once you have a DbContext, you can 
