@@ -2,7 +2,7 @@
 
 If you work with Entity Framework and want to access your database in PowerShell, that's possible with the EFPosh module!
 
->At the time of this writing (May 24th, 2020), we use Entity Framework Core 2.2.6 because Windows PowerShell Editor Services for PS 5.1 has a reliance on .netstandard 2.0. Entity Framework 3.0+ requires .netstandard 2.1 and the two dlls cannot live side by side. So if your Entity Framework class library was built using EF Core 3.0+ it might not run correctly at this time.
+> EFPosh on PowerShell 5.1 uses Entity Framework Core 2.2 while EFPosh on PowerShell 7 uses Entity Framework Core 6.0. So if you build a C# DbContext, use EF Core 2.2 or EFCore 6 based on where you want it to run.
 
 To load an existing library, you simply need to point ```New-EFPoshContext``` to the dll:
 

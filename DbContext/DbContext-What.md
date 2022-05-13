@@ -2,7 +2,7 @@
 
 A DbContext in Entity Framework is the model of your database. Once you have a properly created DbContext, you can query the database, create objects, remove them, track changes, and even create the database if it doesn't already exist!
 
-You always have to start with a DbContext, and EFPosh gives you three ways to create one:
+You always have to start with a DbContext, and EFPosh gives you three ways to create one, ordered below by difficulty level:
 
 1. [Generate a DbContext](DbContext-Generate)
 2. [Manually build a DbContext](DbContext-Build)

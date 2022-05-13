@@ -34,3 +34,4 @@ $Context = New-EFPoshContext -SQLiteFile '.\DbFile.sqlite' -Entities $Tables -En
 The above command will create your database if it is not already created based on the Tables given it! It will *not* update your database to a new schema (like if you wanted to add a column to your database) - there is currently no way to update the schema with this module.
 
 If you wish to do a MSSql database, just use the -MSSql* parameters instead of the -SqliteFile parameter.
+
